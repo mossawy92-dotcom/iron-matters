@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRON MATTERS | نقص الحديد</title>
+<style>
+:root{--ink:#382a32;--muted:#75636c;--pink:#963b60;--pale:#fff9fb;--rose:#f7e4eb;--line:#efd4df}
+*{box-sizing:border-box}body{margin:0;background:var(--pale);color:var(--ink);font:16px/1.7 system-ui,-apple-system,Arial,sans-serif}
+header{background:linear-gradient(135deg,#873653,#c16b8d);color:white;text-align:center;padding:38px 18px}
+header h1{font-size:clamp(2rem,7vw,3.2rem);margin:8px 0}header p{margin:4px auto;max-width:700px}
+main{max-width:900px;margin:auto;padding:18px}section{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;margin:15px 0}
+h2{color:var(--pink);margin:0 0 10px;font-size:1.35rem}.tag{color:var(--pink);font-size:.78rem;font-weight:800;letter-spacing:.08em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}.tile{background:var(--pale);border:1px solid var(--line);border-radius:13px;padding:13px}
+.note{background:#fff1f6;border-left:4px solid #c16b8d;padding:12px;border-radius:9px;margin:12px 0}
+button{border:0;border-radius:999px;padding:10px 15px;background:var(--pink);color:white;font-weight:700;cursor:pointer}
+.lang{display:flex;justify-content:center;gap:8px;margin:12px}.lang button{background:var(--rose);color:var(--pink)}.lang button.active{background:var(--pink);color:white}
+.option{display:block;width:100%;text-align:left;margin:7px 0;background:#fff9fb;color:var(--ink);border:1px solid var(--line);border-radius:10px}
+[dir=rtl]{text-align:right}.hide{display:none}.muted{color:var(--muted);font-size:.92rem}footer{text-align:center;color:var(--muted);padding:20px}
+</style></head>
+<body>
+<header><div>HEALTH AWARENESS • التوعية الصحية</div><h1>IRON MATTERS 🩸</h1>
+<p>Know the signs. Support your health. Get checked when needed.</p>
+<p dir="rtl">تعرّف على العلامات، واهتم بصحتك، وافحص عند الحاجة.</p></header>
+<main>
+<div class="lang">
+<button id="en" class="active" onclick="setLang('en')">English</button>
+<button id="ar" onclick="setLang('ar')">العربية</button>
+<button id="both" onclick="setLang('both')">Both / اللغتين</button>
+</div>
+<section><div class="tag">01 • THE BASICS</div><h2>What is iron deficiency? | ما هو نقص الحديد؟</h2>
+<p data-l="en">Iron is a mineral your body needs to make haemoglobin, the protein in red blood cells that carries oxygen around the body. Iron deficiency means your body's iron stores are low. If it reduces haemoglobin, it can lead to iron-deficiency anaemia.</p>
+<p data-l="ar" dir="rtl">الحديد معدن يحتاجه الجسم لصناعة الهيموغلوبين، وهو بروتين موجود في كريات الدم الحمراء ويساعد على نقل الأكسجين إلى أنحاء الجسم. نقص الحديد يعني انخفاض مخزون الحديد، وإذا أدى إلى انخفاض الهيموغلوبين فقد يسبب فقر الدم الناتج عن نقص الحديد.</p>
+<div class="note"><b>Remember | تذكّر:</b> Low iron stores do not always mean anaemia. قد ينخفض مخزون الحديد مع بقاء مستوى الهيموغلوبين طبيعياً.</div></section>
+<section><div class="tag">02 • SIGNS</div><h2>Common symptoms | الأعراض الشائعة</h2>
+<div class="grid">
+<div class="tile">😴 <b>Fatigue</b><p dir="rtl">التعب والإرهاق</p></div>
+<div class="tile">🌀 <b>Dizziness or headaches</b><p dir="rtl">الدوخة أو الصداع</p></div>
+<div class="tile">🫁 <b>Shortness of breath</b><p dir="rtl">ضيق التنفس، خصوصاً مع المجهود</p></div>
+<div class="tile">💓 <b>Heart palpitations</b><p dir="rtl">خفقان القلب</p></div>
+<div class="tile">🪞 <b>Pale skin</b><p dir="rtl">شحوب البشرة</p></div>
+<div class="tile">💅 <b>Brittle nails or hair loss</b><p dir="rtl">تكسر الأظافر أو تساقط الشعر</p></div>
+<div class="tile">🧠 <b>Poor concentration</b><p dir="rtl">صعوبة التركيز</p></div></div>
+<p class="muted">Symptoms vary. Some people have no symptoms at first. تختلف الأعراض، وقد لا تظهر أعراض في المراحل المبكرة.</p></section>
+<section><div class="tag">03 • WHO IS AT RISK?</div><h2>Who may be more at risk? | من الأكثر عرضة؟</h2>
+<div class="grid">
+<div class="tile"><b>People with heavy periods</b><p dir="rtl">الأشخاص الذين يعانون من غزارة الدورة الشهرية.</p></div>
+<div class="tile"><b>Pregnant women</b><p dir="rtl">النساء الحوامل بسبب زيادة احتياج الجسم للحديد.</p></div>
+<div class="tile"><b>Infants, children and teenagers</b><p dir="rtl">الرضّع والأطفال والمراهقون خلال مراحل النمو.</p></div>
+<div class="tile"><b>People with low-iron diets</b><p dir="rtl">الأشخاص الذين لا يتناولون كميات كافية من مصادر الحديد، بمن فيهم بعض النباتيين.</p></div>
+<div class="tile"><b>People with digestive conditions</b><p dir="rtl">الأشخاص الذين لديهم حالات تؤثر في امتصاص الحديد.</p></div>
+<div class="tile"><b>People with ongoing blood loss</b><p dir="rtl">الأشخاص الذين يعانون من فقدان دم مستمر، مثل بعض حالات نزيف الجهاز الهضمي.</p></div>
+</div></section>
+<section><div class="tag">04 • FOOD & PREVENTION</div><h2>Prevention starts with food | الوقاية تبدأ بالتغذية</h2>
+<div class="grid">
+<div class="tile"><b>Heme iron | الحديد الهيمي</b><p>Meat, chicken and fish.</p><p dir="rtl">اللحوم والدجاج والأسماك. يمتص الجسم هذا النوع بسهولة أكبر.</p></div>
+<div class="tile"><b>Non-heme iron | الحديد غير الهيمي</b><p>Lentils, beans, chickpeas, spinach and iron-fortified cereals.</p><p dir="rtl">العدس والفاصوليا والحمص والسبانخ والحبوب المدعّمة بالحديد.</p></div>
+<div class="tile"><b>Vitamin C | فيتامين C</b><p>Oranges, kiwi, strawberries, tomatoes and peppers help absorb plant-based iron.</p><p dir="rtl">البرتقال والكيوي والفراولة والطماطم والفلفل تساعد على امتصاص الحديد النباتي.</p></div></div>
+<div class="note"><b>Helpful tip | نصيحة:</b> Tea and coffee can reduce iron absorption when consumed with meals. Have them between meals if you are trying to improve iron absorption.<br><span dir="rtl">قد يقلل الشاي والقهوة من امتصاص الحديد عند تناولهما مع الوجبة. يُفضّل الفصل بينهما وبين الوجبات الغنية بالحديد.</span></div></section>
+<section><div class="tag">05 • TESTS & TREATMENT</div><h2>Diagnosis and treatment | التشخيص والعلاج</h2>
+<p><b>CBC:</b> checks haemoglobin and blood-cell measurements. <span dir="rtl">تحليل صورة الدم يفحص الهيموغلوبين ومؤشرات خلايا الدم.</span></p>
+<p><b>Ferritin:</b> helps assess the body's iron stores. <span dir="rtl">تحليل الفيريتين يساعد على تقييم مخزون الحديد.</span></p>
+<p><b>Treatment:</b> depends on the cause and severity. It may include iron supplements prescribed by a clinician, dietary changes, treating blood loss or absorption problems, and sometimes intravenous iron. <span dir="rtl">يعتمد العلاج على السبب وشدة النقص، وقد يشمل مكملات الحديد بوصفة طبية، وتعديل الغذاء، وعلاج سبب فقدان الدم أو مشكلة الامتصاص، وأحياناً إعطاء الحديد عن طريق الوريد.</span></p>
+<div class="note"><b>Safety first | السلامة أولاً:</b> Do not start iron supplements without medical advice. Too much iron can be harmful. <span dir="rtl">لا تبدأ بتناول مكملات الحديد دون استشارة مختص؛ فزيادة الحديد قد تكون ضارة.</span></div></section>
+<section><div class="tag">06 • IRON IN PREGNANCY</div><h2>Iron during pregnancy | الحديد أثناء الحمل</h2>
+<p>Pregnancy increases the body's iron needs to support the mother's blood supply and the baby's growth. Untreated iron-deficiency anaemia can affect the health of both mother and baby.</p>
+<p dir="rtl">يزداد احتياج الجسم للحديد أثناء الحمل لدعم زيادة حجم الدم لدى الأم ونمو الجنين. وقد يؤثر فقر الدم الناتج عن نقص الحديد، إذا لم يُعالج، في صحة الأم والطفل.</p>
+<div class="note">Some studies have found an association between low maternal iron and certain child neurodevelopmental outcomes. This does not prove that iron deficiency directly causes ADHD or that a child will develop hyperactivity.<br><span dir="rtl">وجدت بعض الدراسات ارتباطاً بين انخفاض الحديد لدى الأم وبعض نتائج النمو العصبي لدى الطفل، لكن هذا لا يثبت أن نقص الحديد يسبب اضطراب فرط الحركة وتشتت الانتباه مباشرة، ولا يعني أن الطفل سيصاب به حتماً.</span></div></section>
+<section id="quiz"><div class="tag">07 • QUICK QUIZ</div><h2>Test your knowledge | اختبر معلوماتك</h2>
+<div id="qs"></div><button onclick="score()">See my score | اعرف نتيجتك</button><p id="result" aria-live="polite"></p></section>
+<section><h2>When should you seek help? | متى تطلب المساعدة الطبية؟</h2>
+<p>If you have persistent tiredness, breathlessness, palpitations, very heavy periods, or concerns during pregnancy, speak with a healthcare professional about appropriate testing.</p>
+<p dir="rtl">إذا كنت تعاني من تعب مستمر أو ضيق في التنفس أو خفقان القلب، أو كانت الدورة الشهرية غزيرة جداً، أو لديك استفسارات خلال الحمل، فاستشر مختصاً صحياً لتحديد الحاجة إلى الفحوصات المناسبة.</p>
+<p class="muted">This page is for health education only and does not replace individual medical advice. | هذه الصفحة للتوعية الصحية ولا تغني عن الاستشارة الطبية.</p></section>
+<footer>IRON MATTERS • صحتك تهمنا</footer>
+</main>
+<script>
+function setLang(v){document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('hide',v!=='both'&&e.dataset.l!==v));['en','ar','both'].forEach(x=>document.getElementById(x).classList.toggle('active',x===v));}
+const data=[
+["Which protein carries oxygen in red blood cells? | أي بروتين ينقل الأكسجين في كريات الدم الحمراء؟",["Insulin | الإنسولين","Haemoglobin | الهيموغلوبين","Albumin | الألبومين"],1],
+["Which test helps assess iron stores? | أي تحليل يساعد على تقييم مخزون الحديد؟",["Ferritin | الفيريتين","Blood glucose | سكر الدم","Vitamin D | فيتامين د"],0],
+["Which vitamin improves absorption of plant-based iron? | أي فيتامين يساعد على امتصاص الحديد النباتي؟",["Vitamin C | فيتامين C","Vitamin D | فيتامين D","Vitamin K | فيتامين K"],0],
+["Can iron stores be low while haemoglobin is normal? | هل يمكن أن ينخفض مخزون الحديد مع بقاء الهيموغلوبين طبيعياً؟",["Yes | نعم","No | لا"],0]];
+let ans={};
+document.getElementById('qs').innerHTML=data.map((q,i)=>`<div style="padding:12px 0;border-top:1px solid #efd4df"><b>${i+1}. ${q[0]}</b>${q[1].map((o,j)=>`<button class="option" onclick="ans[${i}]=${j};this.parentNode.querySelectorAll('button').forEach(b=>b.style.outline='');this.style.outline='2px solid #963b60'">${o}</button>`).join('')}</div>`).join('');
+function score(){let n=data.filter((q,i)=>ans[i]===q[2]).length;document.getElementById('result').textContent=`Your score: ${n}/${data.length} • نتيجتك: ${n}/${data.length}`;}
+setLang('both');
+</script></body></html>
